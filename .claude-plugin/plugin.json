@@ -1,0 +1,25 @@
+{
+  "name": "instagram-agent-ko",
+  "description": "instagram-agent 13개 스킬의 한국어 패치판. 한국어 훅 공식 판별(26개), 한국어 훅 점수, 한국어 대본 시간표(초당 5.45음절), 한글 해시태그·행동 요청을 알아보는 캡션 점검을 더했습니다. 원본: Jake Schincariol (MIT).",
+  "version": "1.0.0-ko.1",
+  "author": {
+    "name": "Jake Schincariol (원본) / 최준열 (한국어 패치, ACTS29)",
+    "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
+  },
+  "homepage": "https://github.com/Jakeschincariol/instagram-agent-skill",
+  "repository": "https://github.com/Jakeschincariol/instagram-agent-skill",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "reels",
+    "content",
+    "writing",
+    "humanizer",
+    "social",
+    "marketing",
+    "korean",
+    "한국어",
+    "릴스",
+    "카드뉴스"
+  ]
+}
